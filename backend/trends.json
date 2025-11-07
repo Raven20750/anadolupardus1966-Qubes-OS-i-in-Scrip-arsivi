@@ -1,0 +1,38 @@
+[
+  {
+    "city": "Istanbul",
+    "lat": 41.0082,
+    "lng": 28.9784,
+    "trends": ["#istanbul", "#teknofest", "#kahve"]
+  },
+  {
+    "city": "Ankara",
+    "lat": 39.9334,
+    "lng": 32.8597,
+    "trends": ["#ankara", "#siyaset", "#gençlik"]
+  },
+  {
+    "city": "Izmir",
+    "lat": 38.4237,
+    "lng": 27.1428,
+    "trends": ["#izmir", "#tatil", "#ege"]
+  },
+    {
+    "city": "New York",
+    "lat": 40.7128,
+    "lng": -74.0060,
+    "trends": ["#nyc", "#broadway", "#fashion"]
+  },
+  {
+    "city": "London",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "trends": ["#london", "#royalfamily", "#premierleague"]
+  },
+  {
+    "city": "Tokyo",
+    "lat": 35.6895,
+    "lng": 139.6917,
+    "trends": ["#tokyo", "#anime", "#sushi"]
+  }
+]
