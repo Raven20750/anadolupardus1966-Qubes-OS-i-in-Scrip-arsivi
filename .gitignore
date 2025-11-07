@@ -1,0 +1,10 @@
+# Log files
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE/Editor specific files
+.vscode/
+.idea/
